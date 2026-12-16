@@ -60,6 +60,8 @@ nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--ink)}
 .tag i{width:8px;height:8px;border-radius:50%;background:#2fb36b;box-shadow:0 0 0 4px #2fb36b33}
 .hero h1{font-size:clamp(36px,5.2vw,72px);letter-spacing:-.01em}
 .hero p{color:var(--mute);max-width:52ch;margin:24px 0 32px;font-size:17px}
+.roles{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:24px 0 0;padding:0}
+.roles li{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:15px;font-weight:500;color:var(--ink);white-space:nowrap}
 .now{display:inline-flex;align-items:center;gap:10px;margin:-8px 0 28px;padding:8px 14px 8px 8px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:15px;color:var(--ink)}
 .now b{font-weight:600;font-size:12px;background:var(--blue);color:#fff;border-radius:99px;padding:4px 10px}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
@@ -75,6 +77,7 @@ nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--ink)}
   <div>
     <div class="tag"><i></i>Open to full-stack &amp; front-end roles · on-site, hybrid or remote</div>
     <h1>I'm Manisha, a full-stack engineer who designs before she codes, turning ideas into <em>calm, user-first</em> products from Figma frame to working back end.</h1>
+    <ul class="roles" aria-label="Roles"><li>Full Stack Engineer</li><li>Frontend Developer</li><li>UI/UX Designer</li></ul>
     <p>I'm building web applications at J-NEX Nepal across the front end and back end. Before that I freelanced as a UI/UX designer, so every build I ship starts with research, wireframes and a prototype. Based in Banepa, Nepal.</p>
     <p class="now"><b>Currently</b> building web apps at J-NEX Nepal</p>
     <div class="row"><a class="pill" href="#work">See selected work</a><a class="ghost" href="Manisha-Manandhar-Resume.pdf" target="_blank" rel="noopener">View resume</a></div>
@@ -287,15 +290,15 @@ nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--ink)}
 .cdot{width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--blue)}
 .cring{width:40px;height:40px;margin:-20px 0 0 -20px}
 .cring b{position:absolute;inset:0;border:1.5px solid var(--blue);border-radius:50%;display:grid;place-items:center;font:600 12px/1 Manrope,Inter,sans-serif;color:transparent;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,border-color .3s,color .2s}
-.cring.lbl b{transform:scale(2.1);background:var(--blue);border-color:var(--blue);color:#fff;font-size:6px;letter-spacing:.02em}
+.cring.lbl b{transform:scale(1.6);background:var(--blue);border-color:var(--blue);color:#fff;font-size:7px;letter-spacing:.02em}
 .cring.hov b{transform:scale(1.6);background:#b5573a1f}
 .cring.down b{transform:scale(.7)}
 .cring.lt b{border-color:#f6d7c8}.cring.lt.hov b{background:#f6d7c822}
 .cdot.lt{background:#f6d7c8}
 .cdot.hide{transform:scale(0)!important}
-.cdot{display:none}.cring b{transform:scale(0);border:0}.cring.hov b{transform:scale(0)}.cring.lbl b{transform:scale(2.1)}.cring.lbl.down b{transform:scale(1.8)}
+.cdot{display:none}.cring b{transform:scale(0);border:0}.cring.hov b{transform:scale(0)}.cring.lbl b{transform:scale(1.6)}.cring.lbl.down b{transform:scale(1.35)}
 .ripple{position:fixed;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;border:2px solid var(--blue);pointer-events:none;z-index:59;animation:rip .6s ease-out forwards}
-@keyframes rip{to{transform:scale(5);opacity:0}}
+@keyframes rip{to{transform:scale(4);opacity:0}}
 .trail{position:fixed;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;pointer-events:none;z-index:58;animation:tr .7s ease-out forwards}
 @keyframes tr{to{transform:scale(0);opacity:0}}
 .cf{position:fixed;top:0;left:0;width:10px;height:14px;z-index:50;pointer-events:none;border-radius:2px}
